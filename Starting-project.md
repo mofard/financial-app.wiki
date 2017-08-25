@@ -9,4 +9,11 @@ django-admin.py startproject financial  #start and create project
 tree #check directory branches
 python manage.py runserver 8009 #check if it is correct!
 python manage.py startapp finweb  #create a web application
-tree #to check`
+tree #to check
+#*************
+python manage.py makemigrations
+python manage.py migrate
+
+python manage.py createsuperuser 
+`
+
